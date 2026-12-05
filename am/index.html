@@ -1150,7 +1150,7 @@ Crescătoare pe $(-\infty,-1]$ și $[1,+\infty)$; descrescătoare pe $[-1,1]$.</
   nav.appendChild(d);
  });
  function show(id){
-  var s=document.getElementById(id); if(!s||!s.classList.contains('topic')) s=secs[0];
+  var el=document.getElementById(id), s=el&&el.closest?el.closest('section.topic'):null; if(!s) s=secs[0];
   secs.forEach(function(x){x.classList.toggle('show',x===s);});
   [].forEach.call(document.querySelectorAll('.navlink'),function(a){a.classList.toggle('active',a.dataset.id===s.id);});
   document.getElementById('crumb').textContent=s.dataset.mod;
@@ -1159,7 +1159,7 @@ Crescătoare pe $(-\infty,-1]$ și $[1,+\infty)$; descrescătoare pe $[-1,1]$.</
   if(i<secs.length-1){var b=document.createElement('a');b.className='card-link next';b.href='#'+secs[i+1].id;b.innerHTML='<span>Înainte →</span><b></b>';b.querySelector('b').textContent=secs[i+1].dataset.title;p.appendChild(b);}
   document.title=s.dataset.title+' – AM';
   document.getElementById('side').classList.remove('open');
-  window.scrollTo(0,0);
+  if(el&&el!==s){var d=el.querySelector('details'); if(d) d.open=true; setTimeout(function(){el.scrollIntoView({block:'start'});},60);} else window.scrollTo(0,0);
  }
  window.addEventListener('hashchange',function(){show(location.hash.slice(1));});
  show(location.hash.slice(1));
