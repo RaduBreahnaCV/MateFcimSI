@@ -81,6 +81,7 @@ li{margin:3px 0}
 ol.prop{padding-left:28px}
 ol.prop li{margin:9px 0;padding-left:4px}
 a.solved{font-size:13px;font-weight:600;color:var(--good);text-decoration:none;white-space:nowrap;margin-left:6px;background:var(--good-soft);padding:1px 8px;border-radius:10px}
+.switch{display:inline-block;margin-top:6px;font-size:13px;font-weight:500;text-decoration:none}
 #noResults{display:none;color:var(--muted);font-size:14px;margin:8px}
 @media(max-width:860px){
  nav#side{position:fixed;left:0;top:0;z-index:20;transform:translateX(-100%);transition:transform .2s;box-shadow:0 0 30px rgba(0,0,0,.2)}
@@ -96,7 +97,7 @@ a.solved{font-size:13px;font-weight:600;color:var(--good);text-decoration:none;w
 <body>
 <div class="layout">
 <nav id="side">
- <div class="brand">ALGA <small>Algebră liniară și geometrie analitică</small></div>
+ <div class="brand">ALGA <small>Algebră liniară și geometrie analitică</small><a class="switch" href="am/">↔ Analiză matematică</a></div>
  <input id="search" type="search" placeholder="Caută: elipsă, tangentă, bază…" autocomplete="off">
  <div id="nav"></div>
  <div id="noResults">Nimic găsit.</div>
@@ -130,6 +131,7 @@ a.solved{font-size:13px;font-weight:600;color:var(--good);text-decoration:none;w
 <a class="card-link" href="#ga-cuadrice"><b>Cuadrice</b><span>Sfera, elipsoidul, hiperboloizii…</span></a>
 <a class="card-link" href="#ga-param"><b>Linii parametric și polar</b><span>Cicloidă, astroidă, cardioidă…</span></a>
 </div>
+<div class="box tip"><span class="lbl">Altă materie</span><a href="am/"><b>Analiză matematică →</b></a> serii, integrale improprii, șiruri, limite, derivate, integrale</div>
 <h2>Exersare și recapitulare</h2>
 <div class="grid2">
 <a class="card-link" href="#ex-sl"><b>Exerciții rezolvate</b><span>Pas cu pas, cu explicații</span></a>
